@@ -1,0 +1,2 @@
+# SkyGuard-Perak-Real-Time-Aviation-Intelligence-Tracking-System
+SkyGuard Perak is a zero-cost aviation tracking system built with a 4-tier IoT architecture. It collects real-time flight telemetry over Perak using the OpenSky API, storing data locally in a CSV file. Using Streamlit and Folium, the dashboard charts altitude trends and autonomously infers local airport locations via data density heatmaps.
